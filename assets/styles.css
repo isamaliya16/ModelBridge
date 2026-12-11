@@ -1,0 +1,30 @@
+/* Deliberately small. Fonts, colours and widgets come from the Streamlit theme in .streamlit/config.toml.
+   Never override font-family globally: it breaks the icon font and prints icon names as text. */
+:root{--accent:#7AAACE;--accent2:#9CD5FF;--on-accent:#263445;--border:rgba(128,128,128,.28);--soft:rgba(128,128,128,.10)}
+.block-container{padding-top:2.4rem;padding-bottom:3rem;max-width:1080px}
+[data-testid="stSidebar"]{border-right:1px solid var(--border)}
+[data-testid="stSidebar"] .block-container{padding-top:1.2rem}
+
+/* header */
+.app-title{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  padding:0 0 .9rem 0;margin-bottom:1rem;border-bottom:1px solid var(--border)}
+.app-title h1{font-size:1.5rem;font-weight:700;margin:0;padding:0;line-height:1.25;color:inherit}
+.app-title p{margin:.15rem 0 0 0;font-size:.9rem;color:inherit;opacity:.72}
+.pills{display:flex;gap:.4rem;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:600;padding:.25rem .7rem;
+  border-radius:999px;border:1px solid var(--border);background:var(--soft);color:inherit}
+.pill i{width:8px;height:8px;border-radius:50%;background:#B8C3CF;display:inline-block}
+.pill.ok{border-color:var(--accent2)}.pill.ok i{background:#3f9d6e}
+.brand-side{font-weight:700;font-size:1.05rem;color:inherit;margin-bottom:.2rem}
+
+/* buttons: dark text on the soft-blue accent keeps contrast readable */
+button[kind="primary"],[data-testid="stBaseButton-primary"]{background:var(--accent)!important;border-color:var(--accent)!important;color:var(--on-accent)!important}
+button[kind="primary"]:hover,[data-testid="stBaseButton-primary"]:hover{background:var(--accent2)!important;border-color:var(--accent2)!important}
+.stButton>button,.stDownloadButton>button{border-radius:10px;font-weight:600}
+[data-testid="stChatMessage"]{border:1px solid var(--border);border-radius:14px}
+[data-testid="stExpander"]{border-radius:12px}
+
+/* state badges and notes */
+.badge{display:inline-block;font-size:.74rem;font-weight:700;padding:.15rem .6rem;border-radius:999px;border:1px solid var(--border);background:var(--soft);color:inherit}
+.badge.ok{border-color:#9bd3b5}.badge.err{border-color:#e7b3b3}.badge.run{border-color:var(--accent2)}
+.empty-note{color:inherit;opacity:.72;padding:.8rem 0}
